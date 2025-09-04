@@ -1,0 +1,42 @@
+# Boiler dataset column dictionary (from Nature Scientific Data Table 1)
+# 注：文章表格标签不带“#”，你文件中带“#”——二者为同一测点命名风格差异
+
+PT_8313A.AV_0# — Upper furnace pressure (A) — 炉膛上部压力（A）
+PT_8313B.AV_0# — Upper furnace pressure (B) — 炉膛上部压力（B）
+PT_8313C.AV_0# — Upper furnace pressure (C) — 炉膛上部压力（C）
+PT_8313D.AV_0# — Upper furnace pressure (D) — 炉膛上部压力（D）
+PT_8313E.AV_0# — Upper furnace pressure (E) — 炉膛上部压力（E）
+PT_8313F.AV_0# — Upper furnace pressure (F) — 炉膛上部压力（F）
+
+PTCA_8324.AV_0# — Container outlet vapour pressure — 容器出口蒸汽压力
+PTCA_8322A.AV_0# — Pot pressure (left) — 锅（容器）压力（左侧）
+
+TE_8319A.AV_0# — Flue gas temperature at the upper economizer outlet (left) — 省煤器上部出口烟气温度（左）
+TE_8319B.AV_0# — Flue gas temperature at the upper economizer outlet (right) — 省煤器上部出口烟气温度（右）
+TE_8313B.AV_0# — Temperature in the upper part of the furnace chamber (right) — 炉膛上部温度（右）
+TE_8303.AV_0# — Primary air preheater outlet air temperature — 一次风空气预热器出口空气温度
+TE_8304.AV_0# — Secondary air preheater outlet air temperature — 二次风空气预热器出口空气温度
+TE_8332A.AV_0# — Boiler outlet steam temperature — 锅炉出口蒸汽温度
+
+TV_8329ZC.AV_0# — Primary desuperheater outlet steam temperature regulating valve — 一次减温器出口蒸汽温度调节阀
+
+FT_8301.AV_0# — Primary fan outlet flow rate — 一次风机出口流量
+FT_8302.AV_0# — Secondary fan outlet flow — 二次风机出口流量
+FT_8306A.AV_0# — Return air chamber air flow (left) — 回风室风量（左）
+FT_8306B.AV_0# — Return air chamber air flow (right) — 回风室风量（右）
+
+AIR_8301A.AV_0# — Upper economiser inlet flue gas oxygen (left) — 省煤器上部入口烟气含氧量（左）
+AIR_8301B.AV_0# — Upper economiser inlet flue gas oxygen (right) — 省煤器上部入口烟气含氧量（右）
+
+YFJ3_AI.AV_0# — Induced draft fan motor current — 引风机电机电流
+YFJ3_ZD1.AV_0# — Vibration of induced draft fan bearing shell (A) — 引风机轴承座振动（A）
+YFJ3_ZD2.AV_0# — Vibration of induced draft fan bearing shell (B) — 引风机轴承座振动（B）
+
+SXLTCYZ.AV_0# — Differential pressure between upper and lower hearth (left) — 炉膛上、下部差压（左）
+SXLTCYY.AV_0# — Differential pressure between upper and lower hearth (right) — 炉膛上、下部差压（右）
+
+ZCLCCY.AV_0# — Differential pressure in the left layer — 左层差压
+YCLCCY.AV_0# — Differential pressure in the right layer — 右层差压
+
+YJJWSLL.AV_0# — Primary desuperheating water flow output — 一次减温水流量输出
+ZZQBCHLL.AV_0# — Main steam flow rate after compensation — 主蒸汽流量（补偿后）
